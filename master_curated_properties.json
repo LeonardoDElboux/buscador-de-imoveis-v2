@@ -1,35 +1,5 @@
 [
   {
-    "id": "marques_dias_2607232",
-    "titulo": "Casa para Locação na Vila Pompéia com 3 Dormitórios",
-    "bairro": "Pompéia",
-    "endereco": "Rua Doutor Augusto de Miranda, Pompéia, São Paulo - SP",
-    "latitude": -23.5321,
-    "longitude": -46.6892,
-    "aluguel": 5000.0,
-    "condominio": 0.0,
-    "iptu": 496.21,
-    "custo_total": 5496.21,
-    "quartos": 3,
-    "suites": 1,
-    "banheiros": 3,
-    "vagas": 1,
-    "area": 170.0,
-    "tipo": "casa",
-    "pet": "Sim",
-    "quintal": "Sim",
-    "garagem_fechada": "Sim",
-    "lavanderia": "Sim",
-    "descricao": "Casa para Locação, São Paulo / SP, bairro Vila Pompéia, 3 dormitórios, 3 banheiros, 1 vaga de garagem, área construída 170 m².",
-    "fotos": [
-      "https://imgs1.cdn-imobibrasil.com.br/imagens/imoveis/202606242312589295.jpg",
-      "https://imgs1.cdn-imobibrasil.com.br/imagens/imoveis/202606251124082207.jpg"
-    ],
-    "fonte": "Marques Dias Imóveis",
-    "url": "https://www.marquesdiasimoveis.com.br/imovel/2607232/casa-locacao-sao-paulo-sp-vila-pompeia",
-    "outras_fontes": []
-  },
-  {
     "id": "garoni_CA3935",
     "titulo": "Sobrado com 218m² na City América com 4 Banheiros e 2 Vagas",
     "bairro": "City América",
