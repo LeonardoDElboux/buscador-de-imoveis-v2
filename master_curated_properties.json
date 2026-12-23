@@ -123,37 +123,6 @@
     "outras_fontes": []
   },
   {
-    "id": "quintoandar_895408395",
-    "titulo": "Apartamento para alugar em Lapa com 2 quartos, 37m²",
-    "bairro": "Lapa",
-    "endereco": "Rua Antônio Fidélis, Lapa, São Paulo",
-    "latitude": -23.5139893,
-    "longitude": -46.7045188,
-    "aluguel": 2200.0,
-    "condominio": 500.0,
-    "iptu": 0.0,
-    "custo_total": 2784.0,
-    "quartos": 2,
-    "suites": 0,
-    "banheiros": 1,
-    "vagas": 0,
-    "area": 37,
-    "tipo": "apartamento",
-    "pet": "Não",
-    "quintal": "Não",
-    "garagem_fechada": "Não",
-    "lavanderia": "Sim",
-    "descricao": "Apartamento para locação em Lapa, São Paulo. Possui 2 quartos, 1 banheiros, 0 vagas de garagem e 37m² de área útil.",
-    "fotos": [
-      "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895408395-66.36775682064888895408395_17.jpg",
-      "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895408395-237.59393760796056895408395_0.jpg",
-      "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895408395-627.2330778728847895408395_18.jpg"
-    ],
-    "fonte": "QuintoAndar",
-    "url": "https://www.quintoandar.com.br/imovel/895408395",
-    "outras_fontes": []
-  },
-  {
     "id": "quintoandar_895277716",
     "titulo": "Apartamento para alugar em Perdizes com 2 quartos, 100m²",
     "bairro": "Perdizes",
