@@ -30,37 +30,6 @@
     "outras_fontes": []
   },
   {
-    "id": "quintoandar_895377452",
-    "titulo": "Studiooukitchenette para alugar em Vila Romana com 1 quartos, 40m²",
-    "bairro": "Vila Romana",
-    "endereco": "Rua Tito, Vila Romana, São Paulo",
-    "latitude": -23.5282357,
-    "longitude": -46.6996292,
-    "aluguel": 2470.0,
-    "condominio": 250.0,
-    "iptu": 11.0,
-    "custo_total": 2826.0,
-    "quartos": 1,
-    "suites": 0,
-    "banheiros": 1,
-    "vagas": 0,
-    "area": 40,
-    "tipo": "studiooukitchenette",
-    "pet": "Não",
-    "quintal": "Não",
-    "garagem_fechada": "Não",
-    "lavanderia": "Sim",
-    "descricao": "Studiooukitchenette para locação em Vila Romana, São Paulo. Possui 1 quartos, 1 banheiros, 0 vagas de garagem e 40m² de área útil.",
-    "fotos": [
-      "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895377452-587.12545817676961000691134.jpg",
-      "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895377452-199.7238478606681000691135.jpg",
-      "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895377452-625.3251973812477IMG7276.JPG"
-    ],
-    "fonte": "QuintoAndar",
-    "url": "https://www.quintoandar.com.br/imovel/895377452",
-    "outras_fontes": []
-  },
-  {
     "id": "quintoandar_895127768",
     "titulo": "Apartamento para alugar em Perdizes com 2 quartos, 74m²",
     "bairro": "Perdizes",
@@ -275,6 +244,37 @@
     ],
     "fonte": "QuintoAndar",
     "url": "https://www.quintoandar.com.br/imovel/895377447",
+    "outras_fontes": []
+  },
+  {
+    "id": "quintoandar_895377452",
+    "titulo": "Studiooukitchenette para alugar em Vila Romana com 1 quartos, 40m²",
+    "bairro": "Vila Romana",
+    "endereco": "Rua Tito, Vila Romana, São Paulo",
+    "latitude": -23.5282357,
+    "longitude": -46.6996292,
+    "aluguel": 2376.0,
+    "condominio": 250.0,
+    "iptu": 11.0,
+    "custo_total": 2729.0,
+    "quartos": 1,
+    "suites": 0,
+    "banheiros": 1,
+    "vagas": 0,
+    "area": 40,
+    "tipo": "studiooukitchenette",
+    "pet": "Não",
+    "quintal": "Não",
+    "garagem_fechada": "Não",
+    "lavanderia": "Sim",
+    "descricao": "Studiooukitchenette para locação em Vila Romana, São Paulo. Possui 1 quartos, 1 banheiros, 0 vagas de garagem e 40m² de área útil.",
+    "fotos": [
+      "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895377452-587.12545817676961000691134.jpg",
+      "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895377452-199.7238478606681000691135.jpg",
+      "https://www.quintoandar.com.br/img/crop/landscape/540x360/original895377452-625.3251973812477IMG7276.JPG"
+    ],
+    "fonte": "QuintoAndar",
+    "url": "https://www.quintoandar.com.br/imovel/895377452",
     "outras_fontes": []
   }
 ]
